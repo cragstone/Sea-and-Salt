@@ -1,0 +1,52 @@
+{
+  "id": "aov-seaandsalt",
+  "title": "Age of Vikings: Sea and Salt",
+  "version": "14.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.364",
+    "maximum": "14"
+  },
+  "description": "An Age of Vikings adventure by Don Ford.",
+  "authors": [
+    {
+      "name": "Don Ford",
+      "flags": {}
+    },
+    {
+      "name": "Dangermouse",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "seaandsalt",
+      "label": "Sea and Salt",
+      "path": "packs/seaandsalt",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "aov",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "aov",
+        "type": "system",
+        "compatibility": {
+          "minimum": "13.16"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/cragstone/Sea-and-Salt",
+  "manifest": "https://github.com/cragstone/Sea-and-Salt/releases/latest/download/module.json",
+  "download": "https://github.com/cragstone/Sea-and-Salt/releases/download/14.1/module.zip"
+}
